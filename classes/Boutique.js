@@ -1,6 +1,9 @@
 export class Boutique{
     bibliotheque = [];
 
+    afficherJeux(){
+        
+    }
     ajouterJeu(){
         let jeu = new Jeu(newJeuNom.value, newJeuPrix.value, newJeuCategorie.value, newJeuTypePrix.value);
         this.bibliotheque.push(jeu);
