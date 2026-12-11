@@ -15,3 +15,7 @@ const btnAjouter = document.querySelector(".btnAjouter");
 
 // VARIABLES GENERALES
 
+// CREATION DE MA BILBIOTHEQUe
+let Bibli1 = new Boutique();
+
+console.log(Bibli1.jeux);
