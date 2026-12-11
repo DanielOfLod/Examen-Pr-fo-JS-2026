@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Boutique - Examen JS préfo</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <form Action="./index.html" method="post" id="form">
+        <h1>My Gaming Shop</h1>
+        <br>
+        <input type="text" name="ajoutNom" class="ajoutNom" placeholder="Nom" required>
+        <br>
+        <input type="text" name="ajoutPrix" class="ajoutPrix" placeholder="Prix du billet (€)" required>
+        <br>
+        <select name="categories" id="categorie" required>
+            <option value="titre" disabled selected style="color: white;">Catégorie</option>
+            <option value="action">Action</option>
+            <option value="rpg">RPG</option>
+            <option value="sport">Sport</option>
+            <option value="sruvie">Survie</option>
+        </select>
+        <br>
+        <button class="btnAjouter" type="submit">Ajouter</button>
+    </form>
+
+    <script src="./main.js"></script>
+</body>
+</html>
