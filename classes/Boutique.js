@@ -16,11 +16,12 @@ export class Boutique{
             console.log(this.jeux);
     };
     afficherJeux(){
-        return this.jeux;
-
+        let liste = document.querySelector("#lsite-jeux");
+        this.jeux.forEach(jeu => {
+            liste.append += '<div class="card"> <div class="infos"> <p>Titre</p> <h4>Prix: </h4> <p>Prix</p> <h4>Categorie: </h4> <p>Categorie</p> <p>Type de prix</p> </div> <button class="btn" name="supprimer">Supprimer</button> </div>'
+        });
             // DEBUG
             console.log(this.jeux);
-    }
     nombreJeux(){
         return this.jeux.length;
     }
