@@ -18,6 +18,7 @@ const btnAjouter = document.querySelector(".btnAjouter");
 const listeJeux = document.getElementById("liste-jeux");
 const nbrjeux = document.querySelector(".nbrJeux");
 
+const btnJeuxChers = document.querySelector(".btnJeuxChers");
 const btnSupprimer = document.querySelector(".btnSupprimer");
 
 // VARIABLES GENERALES
@@ -37,11 +38,20 @@ Bibli1.ajouterJeu(jeu4);
 form.addEventListener("submit", (event) =>{
     event.preventDefault();
 
-    Bibli1.ajouterJeu();
+    Bibli1.ajouterJeu(newJeuNom, newJeuPrix, newJeuCategorie, verifierPrix(this.newJeuPrix));
 });
 
 nbrjeux.textContent = Bibli1.jeux.length;
 
+btnJeuxChers.addEventListener("click", (event)=>{
+    event.preventDefault();
+
+    Bibli1.jeux.forEach(element => {
+        if(Jeu.prix > 60){
+            
+        }
+    });
+})
 
 btnSupprimer.addEventListener("click", (event) =>{
     event.preventDefault();

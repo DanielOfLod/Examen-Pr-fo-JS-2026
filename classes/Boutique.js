@@ -1,7 +1,10 @@
+import {Jeu} from "../classes/Jeu.js"
+
 export class Boutique{
     jeux = [];
 
-    ajouterJeu(jeu){
+    ajouterJeu(nom, prix, categorie, type){
+        let jeu = new Jeu(nom, prix, categorie, type)
         this.jeux.push(jeu);
 
             // DEBUG

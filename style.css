@@ -87,7 +87,29 @@ form{
         }
 }
 
-
+.btnJeuxChers{
+    align-self: start;
+    border: none;
+    border-radius: .3rem;
+    align-self: flex-end;
+    margin-block: 20% 0;
+    padding: 2% 5%;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    font-weight: 700;
+    box-shadow: 0 0 10px 0 var(--accent-color);
+    border: 1px solid var(--accent-color);
+    transition: .1s;
+}
+    .btnJeuxChers:active{
+        /* transform: scale(.95); */
+        transition: .1s;
+        background-color: var(--bg-color-secondary);
+        color: var(--text-color);
+    }
+    .btnJeuxChers:hover{
+        transform: scale(1.05);
+    }
 
 #liste-jeux{
     align-self: start;
