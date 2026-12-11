@@ -43,11 +43,11 @@ form.addEventListener("submit", (event) =>{
 nbrjeux.textContent = Bibli1.jeux.length;
 
 
-// btnSupprimer.addEventListener("click", (event) =>{
-//     event.preventDefault();
+btnSupprimer.addEventListener("click", (event) =>{
+    event.preventDefault();
 
-
-// });
+    Bibli1.supprimerJeu();
+});
 
 
 btnAjouter.addEventListener("click", (event)=>{
@@ -63,3 +63,4 @@ btnAjouter.addEventListener("click", (event)=>{
 // DEBUG
 console.log(Bibli1.jeux)
 console.log(Bibli1.jeux.length)
+Bibli1.afficherJeux()
