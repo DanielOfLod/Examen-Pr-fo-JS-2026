@@ -2,13 +2,17 @@ export class Boutique{
     jeux = [];
 
     ajouterJeu(){
-        let jeu = new Jeu(newJeuNom.value, newJeuPrix.value, newJeuCategorie.value, newJeuTypePrix.value);
-        this.jeux.push(jeu);
+        let card = document.createElement("card");
+
+        card.innerHTML = '<p>newJeuNom</p> <p>$(jeu.prix)</p>';
+
+        this.jeux.push(card);
+        this.jeux.appendChild(card)
 
             // DEBUG
             console.log(this.jeux);
     };
-    supprimerJeu(){ //Supprime un film grâce à son INDEX
+    supprimerJeu(){
         this.jeux.splice(index, 1);
 
             // DEBUG
@@ -16,7 +20,7 @@ export class Boutique{
             console.log(this.jeux);
     };
     afficherJeux(){
-        let liste = document.querySelector("#lsite-jeux");
+        let liste = document.querySelector("#liste-jeux");
         this.jeux.forEach(jeu => {
             liste.createElement('<div class="card"> <div class="infos"> <p>Titre</p> <h4>Prix: </h4> <p>Prix</p> <h4>Categorie: </h4> <p>Categorie</p> <p>Type de prix</p> </div> <button class="btn" name="supprimer">Supprimer</button> </div>')
         });

@@ -4,7 +4,10 @@ import {Boutique} from "./classes/Boutique.js";
 import {calculerReduction} from "./fonctions/fonctions.js";
 import {verifierPrix} from "./fonctions/fonctions.js";
 
-import "./data/jeux.js";
+import {jeu1} from "./data/jeux.js";
+import {jeu2} from "./data/jeux.js";
+import {jeu3} from "./data/jeux.js";
+import {jeu4} from "./data/jeux.js";
 
 // DOM
 const form = document.getElementById("form");
@@ -13,8 +16,9 @@ const newJeuPrix = document.querySelector(".ajoutPrix");
 const newJeuCategorie = document.querySelector("#categorie");
 const btnAjouter = document.querySelector(".btnAjouter");
 const listeJeux = document.getElementById("liste-jeux");
+const nbrjeux = document.querySelector(".nbrJeux");
 
-const btnSupprimer = document.querySelector(".btnSsupprimer");
+const btnSupprimer = document.querySelector(".btnSupprimer");
 
 // VARIABLES GENERALES
 
@@ -36,12 +40,14 @@ form.addEventListener("submit", (event) =>{
     Bibli1.ajouterJeu();
 });
 
-btnSupprimer.addEventListener("click", (event) =>{
-    event.preventDefault();
+nbrjeux.textContent = Bibli1.jeux.length;
 
 
-});
+// btnSupprimer.addEventListener("click", (event) =>{
+//     event.preventDefault();
 
+
+// });
 
 
 btnAjouter.addEventListener("click", (event)=>{
@@ -50,6 +56,10 @@ btnAjouter.addEventListener("click", (event)=>{
     Bibli1.ajouterJeu();
 })
 
+
+
+
+
 // DEBUG
 console.log(Bibli1.jeux)
-console.log(Bibli1.length)
+console.log(Bibli1.jeux.length)
