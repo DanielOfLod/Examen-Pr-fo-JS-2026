@@ -28,10 +28,10 @@ const btnSupprimer = document.querySelector(".btnSupprimer");
 // CREATION DE MA BILBIOTHEQUE
 let Bibli1 = new Boutique();
 
-Bibli1.jeux.push(jeu1);
-Bibli1.jeux.push(jeu2);
-Bibli1.jeux.push(jeu3);
-Bibli1.jeux.push(jeu4);
+Bibli1.ajouterJeu(jeu1);
+Bibli1.ajouterJeu(jeu2);
+Bibli1.ajouterJeu(jeu3);
+Bibli1.ajouterJeu(jeu4);
 
 // ACTIONS
 form.addEventListener("submit", (event) =>{

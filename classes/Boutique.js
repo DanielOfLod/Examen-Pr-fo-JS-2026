@@ -1,13 +1,10 @@
 export class Boutique{
     jeux = [];
 
-    ajouterJeu(){
-        let card = document.createElement("card");
-
-        card.innerHTML = '<p>newJeuNom</p> <p>$(jeu.prix)</p>';
-
-        this.jeux.push(card);
-        this.jeux.appendChild(card)
+    ajouterJeu(jeu){
+        
+        this.jeux.push(jeu);
+        conteneur.appendChild(jeu)
 
             // DEBUG
             console.log(this.jeux);
