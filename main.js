@@ -5,6 +5,8 @@ import {JeuxInit} from "./data/jeux.js";
 import {calculerReduction} from "./fonctions/fonctions.js";
 import {verifierPrix} from "./fonctions/fonctions.js";
 
+import "./data/jeux.js";
+
 // DOM
 const form = document.getElementById("form");
 const newJeuNom = document.querySelector(".ajoutNom");
@@ -32,5 +34,5 @@ form.addEventListener("submit", (event) =>{
 btnSupprimer.addEventListener("click", (event) =>{
     event.preventDefault();
 
-    
+
 })
