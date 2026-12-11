@@ -1,7 +1,6 @@
 // IMPORTS
 import {Jeu} from "./classes/Jeu.js";
 import {Boutique} from "./classes/Boutique.js";
-import {JeuxInit} from "./data/jeux.js";
 import {calculerReduction} from "./fonctions/fonctions.js";
 import {verifierPrix} from "./fonctions/fonctions.js";
 
@@ -22,14 +21,13 @@ const btnSupprimer = document.querySelector(".btnSsupprimer");
 
 
 
-// CREATION DE MA BILBIOTHEQUe
+// CREATION DE MA BILBIOTHEQUE
 let Bibli1 = new Boutique();
 
-console.log(Bibli1.jeux);
-Bibli1.jeux.push(JeuxInit.jeu1);
-Bibli1.jeux.push(JeuxInit.jeu2);
-Bibli1.jeux.push(JeuxInit.jeu3);
-Bibli1.jeux.push(JeuxInit.jeu4);
+Bibli1.jeux.push(jeu1);
+Bibli1.jeux.push(jeu2);
+Bibli1.jeux.push(jeu3);
+Bibli1.jeux.push(jeu4);
 
 // ACTIONS
 form.addEventListener("submit", (event) =>{
@@ -44,10 +42,14 @@ btnSupprimer.addEventListener("click", (event) =>{
 
 });
 
-listeJeux.afficherJeux();
+
 
 btnAjouter.addEventListener("click", (event)=>{
     event.preventDefault();
 
     Bibli1.ajouterJeu();
 })
+
+// DEBUG
+console.log(Bibli1.jeux)
+console.log(Bibli1.length)

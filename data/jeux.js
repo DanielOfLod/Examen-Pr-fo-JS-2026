@@ -1,4 +1,5 @@
-import { verifierPrix } from "./fonctions/fonctions.js";
+import { verifierPrix } from "../fonctions/fonctions.js";
+import {Jeu} from "../classes/Jeu.js";
 
 let jeu1 = new Jeu("Starcraft 2", 60, "Action", verifierPrix);
 let jeu2 = new Jeu("The Witcher 3", 75, "RPG", verifierPrix);
