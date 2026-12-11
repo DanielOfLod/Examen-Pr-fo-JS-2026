@@ -14,6 +14,11 @@
     --accent-color-secondary: #2DE2E6;
 }
 
+@font-face {
+    font-family: 'Titre';
+    src: url(./fonts/BrushBlitz-One.ttf);
+}
+
 
 body{
     background-color: var(--bg-color);
@@ -25,21 +30,22 @@ body{
     gap: 7dvh;
     padding: 2% 5%;
     h1{
-        
+        font-family: 'Titre';
         letter-spacing: .15rem;
         margin-block: 5dvh;
-
+        font-weight: 300;
     }
 
 }
 
 form{
-    background: #363636;
+    background: var(--bg-color-secondary);
     width: 50dvw;
     display: flex;
     flex-direction: column;
     padding: 4%;
     border-radius: 1.5rem;
+    border: 2px solid var(--text-color-dark);
     h1{
         text-align: center;
     }
@@ -54,9 +60,12 @@ form{
             color: rgba(255, 255, 255, 0.459);
         }
     select{
-        background-color: #ff8000;
+        background-color: var(--accent-color);
+        border: none;
+        border-radius: .3rem;
+        color: rgba(255, 255, 255, 0.459);
         option{
-            color: #1481BA;
+            color: rgba(255, 255, 255, 0.459);
         }
     }
     button{
@@ -64,9 +73,10 @@ form{
         border: none;
         margin: auto;
         border-radius: .3rem;
-        background-color: rgb(255, 133, 27);
+        background-color: var(--accent-color);
         color: white;
         padding-block: 2%;
+        border: 2px solid #a83600dd;
     }
         button:active{
             transform: scale(.95);
