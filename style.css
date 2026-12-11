@@ -45,7 +45,7 @@ form{
     flex-direction: column;
     padding: 4%;
     border-radius: 1.5rem;
-    border: 2px solid var(--text-color-dark);
+    border: 2px solid #b929059b;
     h1{
         text-align: center;
     }
@@ -55,17 +55,18 @@ form{
         background-color: var(--accent-color);
         border-radius: .3rem;
         padding-inline: 2%;
+        color: #F5F1E8;
     }
         input::placeholder{
-            color: rgba(255, 255, 255, 0.459);
+            color: #8c1e00;
         }
     select{
         background-color: var(--accent-color);
         border: none;
         border-radius: .3rem;
-        color: rgba(255, 255, 255, 0.459);
+        color: #8c1e00;
         option{
-            color: rgba(255, 255, 255, 0.459);
+            color: #8c1e00;
         }
     }
     button{

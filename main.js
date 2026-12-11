@@ -6,6 +6,10 @@ import {} from "./fonctions/fonctions.js";
 
 // DOM
 const form = document.querySelector("#form");
+const newJeuNom = document.querySelector(".ajoutNom");
+const newJeuPrix = document.querySelector(".ajoutPrix");
+const newJeuCategorie = document.querySelector("#categorie");
+const btnAjouter = document.querySelector(".btnAjouter");
 
 
 // VARIABLES GENERALES
