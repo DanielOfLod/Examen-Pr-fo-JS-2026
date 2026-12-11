@@ -19,3 +19,6 @@ const btnAjouter = document.querySelector(".btnAjouter");
 let Bibli1 = new Boutique();
 
 console.log(Bibli1.jeux);
+Bibli1.jeux.push(JeuxInit.jeux)
+
+// ACTIONS

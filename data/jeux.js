@@ -1,6 +1,5 @@
 
-export class JeuxInit{
-    jeux = [
+jeux = [
         { 
             titre: "Starcraft 2",
             prix: 60,
@@ -26,5 +25,4 @@ export class JeuxInit{
             prix: 25,
             genre: "Survie"
         },
-    ]
-};
+];
