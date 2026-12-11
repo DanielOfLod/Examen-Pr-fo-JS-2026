@@ -86,94 +86,14 @@ form{
         }
 }
 
-#btnSupprimerParIndex{
-    align-self: start;
-    .btn{
-        border: none;
-        border-radius: .3rem;
-        align-self: flex-end;
-        margin-block: 20% 0;
-        padding: 2% 5%;
-        background-color: var(--accent-color);
-        color: var(--text-color);
-        font-weight: 700;
-        box-shadow: 0 0 10px 0 var(--accent-color);
-        border: 1px solid var(--accent-color);
-        transition: .1s;
-    }
-        .btn:active{
-            /* transform: scale(.95); */
-            transition: .1s;
-            background-color: var(--bg-color-secondary);
-            color: var(--text-color);
-        }
-        .btn:hover{
-            transform: scale(1.05);
-        }
-}
-
-#btnAfficherTousLesFilms{
-    align-self: start;
-    .btn{
-        border: none;
-        border-radius: .3rem;
-        align-self: flex-end;
-        margin-block: 20% 0;
-        padding: 2% 5%;
-        background-color: var(--accent-color);
-        color: var(--text-color);
-        font-weight: 700;
-        box-shadow: 0 0 10px 0 var(--accent-color);
-        border: 1px solid var(--accent-color);
-        transition: .1s;
-    }
-        .btn:active{
-            /* transform: scale(.95); */
-            transition: .1s;
-            background-color: var(--bg-color-secondary);
-            color: var(--text-color);
-        }
-        .btn:hover{
-            transform: scale(1.05);
-        }
-}
-
-#filtre{
-    /* background-color: red; */
-    margin-top: 30%;
-    .btnFiltreDuree{
-        text-align: center;
-        padding: 2%;
-        background-color: #101010;
-        border-radius: .3rem;
-        box-shadow: 0 0 2px 0 var(--accent-color);
-        transition: .3s;
-        border: none;
-        color: var(--text-color-dark);
-        h2{
-            font-size: 1rem;
-            text-wrap: nowrap;
-        }
-    }
-        .btnFiltreDuree:hover{
-            transform: scale(1.05);
-            transition: .3s;
-            box-shadow: 0 0 10px 0 var(--accent-color);
-        }
-    .filtreBtnToggle{
-        background-color: var(--accent-color);
-        color: var(--bg-color-secondary);
-        box-shadow: 0 0 15px 0 var(--accent-color);
-    }
-}
 
 
-#liste-films{
+#liste-jeux{
     align-self: start;
     display: grid;
     .card{
         width: 30dvw;
-        background: linear-gradient(#bf0000, #ffa43c);
+        background: linear-gradient(#f15000, #e57a00);
         border-radius: 1.5rem;
         display: flex;
         flex-direction: column;
