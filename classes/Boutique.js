@@ -5,8 +5,12 @@ export class Boutique{
 
     ajouterJeu(nom, prix, categorie, type){
         let jeu = new Jeu(nom, prix, categorie, type)
-        this.jeux.push(jeu);
+        let liste = document.querySelector("#liste-jeux")
 
+        liste.createElement = '<div class="card"> <div class="infos"> <p>${newJeuNom.value}</p> <h4>Prix: </h4> <p>${newJeuPrix.value}</p> <h4>Categorie: </h4> <p>${newJeuCategorie.value}</p> </div> <button class="btnSupprimer" name="supprimer">Supprimer</button> </div>'
+
+
+        this.jeux.push(jeu)
             // DEBUG
             console.log(this.jeux);
     };
@@ -18,13 +22,26 @@ export class Boutique{
             console.log(this.jeux);
     };
     afficherJeux(){
+        const list = document.querySelector("#liste-jeux")
+        const card = document.querySelector(".card")
         this.jeux.forEach(jeu => {
-            document.querySelector("#liste-jeux").createElement = '<p>Suce</p>'
+        card.classList = "card";
+
+        
+        const contenu = `
+                <div class="card">
+                    <h5>${jeu.nom}</h5>
+                    <p>${jeu.prix}</p>
+                </div>
+                `;
+
+        list.innerHTML += contenu;
         });
+
             // DEBUG
             console.log(this.jeux);
     };
     nombreJeux(){
         return this.jeux.length;
-    }
+    };
 };
