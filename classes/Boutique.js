@@ -22,20 +22,19 @@ export class Boutique{
             console.log(this.jeux);
     };
     afficherJeux(){
-        const list = document.querySelector("#liste-jeux")
-        const card = document.querySelector(".card")
+        const list = document.querySelector("#liste-jeux");
+        const card = document.querySelector(".card");
         this.jeux.forEach(jeu => {
-        card.classList = "card";
+            const card = document.createElement("div");
+            const contenu = `
+                    <div class="card">
+                        <h5>${jeu.titre}</h5>
+                        <p>${jeu.prix}</p>
+                        <p>${jeu.categorie}</p>
+                    </div>
+                    `;
 
-        
-        const contenu = `
-                <div class="card">
-                    <h5>${jeu.nom}</h5>
-                    <p>${jeu.prix}</p>
-                </div>
-                `;
-
-        list.innerHTML += contenu;
+            list.innerHTML += contenu;
         });
 
             // DEBUG
