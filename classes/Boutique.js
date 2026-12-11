@@ -19,7 +19,7 @@ export class Boutique{
     };
     afficherJeux(){
         this.jeux.forEach(jeu => {
-            document.querySelector("#liste-jeux").createElement = '<div class="card"> <div class="infos"> <p>Titre</p> <h4>Prix: </h4> <p>Prix</p> <h4>Categorie: </h4> <p>Categorie</p> <p>Type de prix</p> </div> <button class="btn" name="supprimer">Supprimer</button> </div>'
+            document.querySelector("#liste-jeux").createElement = '<p>Suce</p>'
         });
             // DEBUG
             console.log(this.jeux);

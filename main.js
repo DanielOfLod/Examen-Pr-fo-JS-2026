@@ -51,7 +51,7 @@ btnJeuxChers.addEventListener("click", (event)=>{
             
         }
     });
-})
+});
 
 btnSupprimer.addEventListener("click", (event) =>{
     event.preventDefault();
@@ -63,14 +63,14 @@ btnSupprimer.addEventListener("click", (event) =>{
 btnAjouter.addEventListener("click", (event)=>{
     event.preventDefault();
 
-    Bibli1.ajouterJeu();
-})
+    Bibli1.ajouterJeu(newJeuNom.value, newJeuPrix.value, newJeuCategorie.value, verifierPrix(newJeuPrix.value));
+});
 
 
 
 
 
 // DEBUG
-console.log(Bibli1.jeux)
-console.log(Bibli1.jeux.length)
-Bibli1.afficherJeux()
+console.log(Bibli1.jeux);
+console.log(Bibli1.jeux.length);
+Bibli1.afficherJeux();
