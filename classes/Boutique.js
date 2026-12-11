@@ -22,7 +22,8 @@ export class Boutique{
         });
             // DEBUG
             console.log(this.jeux);
+    };
     nombreJeux(){
         return this.jeux.length;
     }
-}
+};

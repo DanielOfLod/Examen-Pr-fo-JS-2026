@@ -15,15 +15,21 @@ const newJeuCategorie = document.querySelector("#categorie");
 const btnAjouter = document.querySelector(".btnAjouter");
 const listeJeux = document.getElementById("liste-jeux");
 
-const btnSupprimer 
+const btnSupprimer = document.querySelector(".btnSsupprimer");
 
 // VARIABLES GENERALES
+
+
+
 
 // CREATION DE MA BILBIOTHEQUe
 let Bibli1 = new Boutique();
 
 console.log(Bibli1.jeux);
-Bibli1.jeux.push(JeuxInit.jeux);
+Bibli1.jeux.push(JeuxInit.jeu1);
+Bibli1.jeux.push(JeuxInit.jeu2);
+Bibli1.jeux.push(JeuxInit.jeu3);
+Bibli1.jeux.push(JeuxInit.jeu4);
 
 // ACTIONS
 form.addEventListener("submit", (event) =>{
@@ -39,3 +45,9 @@ btnSupprimer.addEventListener("click", (event) =>{
 });
 
 listeJeux.afficherJeux();
+
+btnAjouter.addEventListener("click", (event)=>{
+    event.preventDefault();
+
+    Bibli1.ajouterJeu();
+})

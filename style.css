@@ -93,7 +93,7 @@ form{
     display: grid;
     .card{
         width: 30dvw;
-        background: linear-gradient(#ff5500, #290000);
+        background: linear-gradient(#ff5500, #590000);
         border-radius: 1.5rem;
         display: flex;
         flex-direction: column;
@@ -104,7 +104,7 @@ form{
         .infos{
             padding: 1% 10%;
         }
-        .btn{
+        .btnSupprimer{
             border: none;
             border-radius: .3rem;
             align-self: flex-end;
@@ -115,7 +115,7 @@ form{
             font-weight: 700;
             box-shadow: 0 0 10px 0 #ff4000b4;
         }
-            .btn:active{
+            .btnSupprimer:active{
                 transform: scale(.95);
                 background-color: var(--bg-color-secondary);
                 color: var(--text-color);
